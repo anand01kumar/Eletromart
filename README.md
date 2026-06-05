@@ -118,8 +118,7 @@ db.users.updateOne({ email: "admin@example.com" }, { $set: { role: "admin" } })
 3. Login as admin → Go to Dashboard → Click **"Seed Sample Products"**
 
 Or use the demo credentials (if seeded):
-- **Admin:** admin@electromart.com / admin123
-- **User:** user@test.com / user123
+
 
 ---
 
